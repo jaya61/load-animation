@@ -18,6 +18,9 @@ This project is ideal for practicing CSS keyframes, animations, and transitions,
 
 ## Demo
 
-https://github.com/user-attachments/assets/7ddec93e-99b4-4628-ad4b-530830ab5ba4
+
+
+
+https://github.com/user-attachments/assets/523635bb-202c-48c4-826d-248f06c6d366
 
 
